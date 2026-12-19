@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eutcowarehouselabel</title>
+<style>
+:root{--ink:#172b4d;--muted:#718096;--teal:#087e8b;--teal2:#06636d;--bg:#f3f6f9;--line:#e1e8ef;--white:#fff;--red:#bd4050;--shadow:0 8px 26px rgba(25,45,70,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1500px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}.brand{display:flex;gap:11px;align-items:center}.logo{width:42px;height:42px;background:var(--teal);color:white;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:20px}.brand h1{font-size:19px;margin:0}.brand p{font-size:12px;color:var(--muted);margin:2px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:white;color:var(--ink);border-radius:9px;padding:9px 12px;font-weight:650}.btn:hover{border-color:#aebfcb}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:var(--teal2)}.danger{color:var(--red)}.small{padding:6px 9px;font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:15px}.stat,.panel{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.stat{padding:12px 16px}.stat b{display:block;font-size:23px}.stat span,.muted,.hint{color:var(--muted);font-size:12px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);gap:15px;align-items:start}.panel{padding:17px;margin-bottom:14px}.head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.head h2{font-size:15px;margin:0}.section-title{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.06em;color:#526579;margin:16px 0 9px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:650;color:#526579}.field input,.field select,.field textarea{width:100%;border:1px solid #dce5ec;border-radius:8px;padding:9px 10px;background:#fff;color:var(--ink);outline:none}.field textarea{resize:vertical;min-height:65px}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #087e8b18}.row{display:flex;align-items:center;gap:8px}.row>*{min-width:0}.between{justify-content:space-between}.tabs{display:flex;gap:4px;background:#f0f4f7;padding:4px;border-radius:9px}.tab{border:0;background:transparent;border-radius:7px;padding:7px 10px;font-size:12px;font-weight:700;color:#65768a}.tab.active{background:white;color:var(--ink);box-shadow:0 1px 4px #172b4d18}.hidden{display:none!important}.divider{height:1px;background:var(--line);margin:14px 0}.field-card{border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;background:#fbfcfd}.field-card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:700;font-size:12px}.field-controls{display:grid;grid-template-columns:1.2fr .8fr 1fr 1fr;gap:7px}.field-controls input,.field-controls select{min-width:0;width:100%;padding:7px;border:1px solid #dce5ec;border-radius:7px;background:white;color:var(--ink);font-size:12px}.check{display:flex;gap:6px;align-items:center;font-size:12px;color:#526579}.preview-area{background:#f0f4f7;border:1px dashed #d4dfe7;border-radius:11px;min-height:270px;padding:16px;display:grid;place-items:center;overflow:auto}.label-preview{background:white;color:#111;display:flex;flex-direction:column;justify-content:center;gap:7px;padding:12px;overflow:hidden;overflow-wrap:anywhere;box-shadow:0 4px 14px #172b4d14}.preview-field{white-space:pre-wrap;overflow-wrap:anywhere}.label-list{display:flex;flex-direction:column;gap:7px}.label-row{display:grid;grid-template-columns:20px minmax(0,1fr) auto;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;padding:9px;background:white}.label-row input{accent-color:var(--teal)}.label-main{min-width:0}.label-main b{display:block;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.label-main small{font-size:11px;color:var(--muted)}.row-actions{display:flex;gap:4px}.empty{border:1px dashed var(--line);border-radius:10px;padding:25px;text-align:center;color:var(--muted)}.printbar{position:sticky;bottom:10px;background:white;border:1px solid var(--line);box-shadow:0 8px 30px #142a401c;border-radius:11px;padding:11px;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}.printbar small{display:block;color:var(--muted);font-size:11px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#172b4d;color:white;padding:10px 15px;border-radius:9px;z-index:10;box-shadow:var(--shadow)}.template-list{display:flex;flex-wrap:wrap;gap:7px}.template-chip{border:1px solid var(--line);background:#f8fafc;border-radius:8px;padding:7px 9px;font-size:12px}.template-chip button{border:0;background:none;color:var(--red);margin-left:6px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.app{padding:14px}}@media(max-width:560px){.top{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions .btn{flex:1}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.field-controls{grid-template-columns:1fr 1fr}.stats{gap:6px}.stat{padding:10px}.stat b{font-size:19px}.panel{padding:13px}.label-row{grid-template-columns:18px minmax(0,1fr)}.row-actions{grid-column:2;justify-content:flex-end}.printbar{align-items:stretch;flex-direction:column}.printbar .btn{width:100%}}
+#printRoot{display:none}
+@media print{
+ @page{size:var(--page-w) var(--page-h);margin:0}
+ html,body{margin:0!important;padding:0!important;background:white!important}
+ body>*:not(#printRoot){display:none!important}
+ #printRoot{display:block!important}
+ .print-sheet{width:var(--page-w);height:var(--page-h);page-break-after:always;break-after:page;overflow:hidden;display:flex;padding:0;margin:0}
+ .print-label{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:var(--field-gap);padding:var(--inner-pad);overflow:hidden;overflow-wrap:anywhere;color:#000;background:#fff}
+ .print-field{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.2}
+ .print-sheet:last-child{page-break-after:auto;break-after:auto}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">EL</div><div><h1>EUTCO LABEL</h1><p>Print label details</p></div></div>
+ <div class="actions"><button class="btn" id="clearBtn">Clear labels</button><button class="btn primary" id="printTop">Print selected ↗</button></div>
+</header>
+<section class="stats"><div class="stat"><b id="totalCount">0</b><span>Total labels</span></div><div class="stat"><b id="batchCount">0</b><span>Batches</span></div><div class="stat"><b id="selectedCount">0</b><span>Selected to print</span></div></section>
+<main class="layout">
+<div>
+ <section class="panel">
+  <div class="head"><h2>Label setup</h2><div class="tabs"><button class="tab active" data-tab="batch">Multiple Labels</button><button class="tab" data-tab="single">Single label</button></div></div>
+  <div id="batchForm">
+   <div class="grid">
+    <div class="field full"><label>Customer Name</label><input id="batchName" placeholder="Customer name"></div>
+    <div class="field"><label>Number of packages</label><input id="batchTotal" type="number" min="1" max="500" value="10"></div>
+    <div class="field"><label>Start numbering from</label><input id="batchStart" type="number" min="1" value="1"></div>
+    <div class="field"><label>Number format</label><select id="numberStyle"><option value="fraction">fraction</option><option value="plain">Sequence</option><option value="none">No numbering</option></select></div>
+    <div class="field"><label>Copies of each label</label><input id="batchCopies" type="number" min="1" max="99" value="1"></div>
+   </div>
+   <div class="row between" style="margin-top:13px"><span class="hint">Please fill the below details</span><button class="btn primary" id="generateBatch">Generate label →</button></div>
+  </div>
+  <div id="singleForm" class="hidden">
+   <div class="grid">
+    <div class="field full"><label>Label name</label><input id="singleName" placeholder="e.g. Special carton label"></div>
+    <div class="field"><label>Number / reference (optional)</label><input id="singleNumber" placeholder="eg 001"></div>
+    <div class="field"><label>Copies</label><input id="singleCopies" type="number" min="1" max="99" value="1"></div>
+   </div>
+   <div class="row between" style="margin-top:13px"><span class="hint">Create and print single label</span><button class="btn primary" id="addSingle">Add label</button></div>
+  </div>
+ </section>
+ <section class="panel">
+  <div class="head"><h2>Design & formatting</h2><span class="hint"></span></div>
+  <div class="section-title">Label size & orientation</div>
+  <div class="grid">
+   <div class="field"><label>Orientation</label><select id="orientation"><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></div>
+   <div class="field"><label>Preset size</label><select id="sizePreset"><option value="custom">Custom size</option><option value="100x150">100 × 150 mm</option><option value="100x120">100 × 120 mm</option><option value="58x39">58 × 39 mm</option><option value="100x100">100 × 100 mm</option><option value="150x100">150 × 100 mm</option></select></div>
+   <div class="field"><label>Width (mm)</label><input id="labelWidth" type="number" min="20" max="300" value="100"></div>
+   <div class="field"><label>Height (mm)</label><input id="labelHeight" type="number" min="20" max="400" value="150"></div>
+  </div>
+  <div class="section-title">TITLE</div>
+  <div id="fieldEditor"></div>
+  <button class="btn" id="addField">+ Add text field</button>
+  <div class="hint" style="margin-top:7px">Each texts has its own font,size,weight etc</div>
+  <div class="section-title">Border & spacing</div>
+  <div class="grid">
+   <div class="field"><label>Border style</label><select id="borderStyle"><option value="solid">Solid</option><option value="dashed">Dashed</option><option value="dotted">Dotted</option><option value="double">Double</option><option value="none">No border</option></select></div>
+   <div class="field"><label>Border thickness (mm)</label><select id="borderWidth"><option value="0.2">Thin – 0.2</option><option value="0.4" selected>Regular – 0.4</option><option value="0.7">Thick – 0.7</option><option value="1.5">Extra thick 1.5</option></select></div>
+   <div class="field"><label>Inner padding (mm)</label><input id="innerPad" type="number" min="0" max="20" value="5"></div>
+   <div class="field"><label>Space between fields (mm)</label><input id="fieldGap" type="number" min="0" max="20" value="3"></div>
+  </div>
+  <div class="divider"></div>
+  <div class="section-title">Saved templates</div>
+  <div class="row"><div class="field" style="flex:1"><label>Template name</label><input id="templateName" placeholder="e.g. Warehouse pallet label"></div><button class="btn primary" id="saveTemplate" style="align-self:end">Save template</button></div>
+  <div id="templateList" class="template-list" style="margin-top:10px"><span class="hint">No saved templates yet.</span></div>
+ </section>
+</div>
+<div>
+ <section class="panel">
+  <div class="head"><h2>Live preview</h2><span class="hint" id="previewHint">Design preview</span></div>
+  <div class="preview-area"><div class="label-preview" id="previewLabel"></div></div>
+  <div class="hint" style="margin-top:9px"></div>
+ </section>
+ <section class="panel">
+  <div class="head"><div><h2>Generated Labels</h2><span class="hint" id="listSub"></span></div><button class="btn small" id="selectAll">Select all</button></div>
+  <div class="row between" style="margin-bottom:10px"><b style="font-size:12px">Label list</b><button class="btn small danger" id="deleteSelected">Delete selected</button></div>
+  <div id="labelList" class="label-list"><div class="empty">No labels yet.<br><span class="hint">Create a batch or add a single label.</span></div></div>
+  <div class="printbar"><div><b><span id="printSelectedCount">0</span> labels selected</b><small>Print only selected labels</small></div><button class="btn primary" id="printBottom">Print selected labels ↗</button></div>
+ </section>
+</div>
+</main>
+</div>
+<div id="printRoot"></div><div id="toast" class="toast hidden"></div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+let labels=[],templates=[],nextId=1,activeTab='batch',editingId=null;
+const defaults=[{text:'Title',size:20,font:'Arial',bold:true,align:'center'},{text:'Pallet/Package/Loose',size:14,font:'Arial',bold:false,align:'left'},{text:'{number}',size:28,font:'Arial',bold:true,align:'center'}];
+let fields=structuredClone(defaults);
+let design={orientation:'portrait',width:100,height:150,borderStyle:'solid',borderWidth:.4,innerPad:5,fieldGap:3};
+try{const raw=localStorage.getItem('labelStudioPro');if(raw){const d=JSON.parse(raw);labels=d.labels||[];templates=d.templates||[];nextId=d.nextId||1;}else{const legacy=JSON.parse(localStorage.getItem('labelStudioData')||'{}');labels=(legacy.labels||[]).map(l=>({...l,fields:[{text:l.title||'',size:20,font:'Arial',bold:true,align:'center'},{text:l.details||'',size:14,font:'Arial',bold:false,align:'left'},{text:l.number||'',size:28,font:'Arial',bold:true,align:'center'}],design:{...design}}));nextId=legacy.nextId||1;}}catch(e){}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fonts=['Arial','Helvetica','Verdana','Tahoma','Georgia','Times New Roman','Courier New'];
+function toast(t){$('toast').textContent=t;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2200)}
+function persist(){localStorage.setItem('labelStudioPro',JSON.stringify({labels,templates,nextId}))}
+function snapshot(){return {fields:structuredClone(fields),design:structuredClone(design)}}
+function readDesign(){design.orientation=$('orientation').value;design.width=+ $('labelWidth').value||100;design.height=+ $('labelHeight').value||150;design.borderStyle=$('borderStyle').value;design.borderWidth=+$('borderWidth').value;design.innerPad=+$('innerPad').value||0;design.fieldGap=+$('fieldGap').value||0}
+function applyDesign(d){design={...design,...d};$('orientation').value=design.orientation;$('labelWidth').value=design.width;$('labelHeight').value=design.height;$('borderStyle').value=design.borderStyle;$('borderWidth').value=design.borderWidth;$('innerPad').value=design.innerPad;$('fieldGap').value=design.fieldGap;renderFields();updatePreview()}
+function dimensions(){readDesign();return design.orientation==='landscape'?{w:Math.max(design.width,design.height),h:Math.min(design.width,design.height)}:{w:Math.min(design.width,design.height),h:Math.max(design.width,design.height)}}
+function renderFields(){const root=$('fieldEditor');root.innerHTML=fields.map((f,i)=>`<div class="field-card" data-index="${i}"><div class="field-card-head"><span>Field ${i+1}</span><button class="btn small danger" data-remove="${i}" ${fields.length===1?'disabled':''}>Remove</button></div><div class="field full"><label>Text / content</label><textarea data-prop="text" data-i="${i}" rows="2">${esc(f.text)}</textarea></div><div class="field-controls" style="margin-top:8px"><select data-prop="font" data-i="${i}" aria-label="Font family">${fonts.map(x=>`<option ${f.font===x?'selected':''}>${x}</option>`).join('')}</select><input type="number" min="5" max="96" value="${f.size}" data-prop="size" data-i="${i}" aria-label="Font size"><select data-prop="align" data-i="${i}" aria-label="Alignment"><option value="left" ${f.align==='left'?'selected':''}>Left</option><option value="center" ${f.align==='center'?'selected':''}>Center</option><option value="right" ${f.align==='right'?'selected':''}>Right</option></select><label class="check"><input type="checkbox" data-prop="bold" data-i="${i}" ${f.bold?'checked':''}> Bold</label></div></div>`).join('');}
+function renderPreview(){const d=dimensions(),p=$('previewLabel');const scale=Math.min(340/d.w,390/d.h);p.style.width=(d.w*scale)+'px';p.style.height=(d.h*scale)+'px';p.style.border=design.borderStyle==='none'?'none':`${Math.max(1,design.borderWidth*scale*3.78)}px ${design.borderStyle} #111`;p.style.padding=(design.innerPad*scale*3.78)+'px';p.style.gap=(design.fieldGap*scale*3.78)+'px';const example=fields.map(f=>`<div class="preview-field" style="font-family:${esc(f.font)};font-size:${Math.max(7,f.size*scale*.85)}px;font-weight:${f.bold?'700':'400'};text-align:${f.align}">${esc(f.text.replaceAll('{number}','1/10'))}</div>`).join('');p.innerHTML=example||'<span class="hint">Add a text field to preview</span>';$('previewHint').textContent=`${d.w} × ${d.h} mm · ${design.orientation}`;}
+function updatePreview(){readDesign();renderPreview()}
+function renderTemplates(){const root=$('templateList');if(!templates.length){root.innerHTML='<span class="hint">No saved templates yet.</span>';return;}root.innerHTML=templates.map((t,i)=>`<span class="template-chip"><button data-load-template="${i}" style="color:var(--ink)">${esc(t.name)} ↗</button><button data-delete-template="${i}" title="Delete template">×</button></span>`).join('')}
+function render(){const chosen=labels.filter(x=>x.selected);$('totalCount').textContent=labels.length;$('batchCount').textContent=new Set(labels.map(x=>x.batchId).filter(Boolean)).size;$('selectedCount').textContent=chosen.length;$('printSelectedCount').textContent=chosen.length;$('listSub').textContent=labels.length?`${labels.length} labels · ${new Set(labels.map(x=>x.batchId).filter(Boolean)).size} batches`:'Create a batch or single label to begin.';const root=$('labelList');if(!labels.length){root.innerHTML='<div class="empty">No labels yet.<br><span class="hint">Create a batch or add a single label.</span></div>';return;}root.innerHTML=labels.map(l=>`<div class="label-row"><input type="checkbox" data-select="${l.id}" ${l.selected?'checked':''}><div class="label-main"><b>${esc(l.name)}</b><small>${esc(l.number||'No number')} · ${l.copies} ${l.copies===1?'copy':'copies'}${l.batchName?' · '+esc(l.batchName):''}</small></div><div class="row-actions"><button class="btn small" data-edit="${l.id}">Edit</button><button class="btn small" data-copy="${l.id}">Copy</button><button class="btn small danger" data-delete="${l.id}">×</button></div></div>`).join('')}
+function switchTab(t){activeTab=t;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));$('batchForm').classList.toggle('hidden',t!=='batch');$('singleForm').classList.toggle('hidden',t!=='single')}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
+$('fieldEditor').addEventListener('input',e=>{const el=e.target;if(!el.dataset.prop)return;const i=+el.dataset.i;fields[i][el.dataset.prop]=el.type==='checkbox'?el.checked:el.dataset.prop==='size'?+el.value:el.value;updatePreview()});
+$('fieldEditor').addEventListener('change',e=>{const el=e.target;if(!el.dataset.prop)return;const i=+el.dataset.i;fields[i][el.dataset.prop]=el.type==='checkbox'?el.checked:el.dataset.prop==='size'?+el.value:el.value;updatePreview()});
+$('fieldEditor').addEventListener('click',e=>{const b=e.target.closest('[data-remove]');if(b){fields.splice(+b.dataset.remove,1);renderFields();updatePreview()}});
+$('addField').addEventListener('click',()=>{fields.push({text:'New text field',size:14,font:'Arial',bold:false,align:'left'});renderFields();updatePreview()});
+function makeLabel(name,number,copies,batchName,batchId){return {id:nextId++,name,number,copies,batchName,batchId,fields:structuredClone(fields),design:structuredClone(design),selected:true}}
+$('generateBatch').addEventListener('click',()=>{readDesign();const total=+$('batchTotal').value,start=+$('batchStart').value,copies=+$('batchCopies').value;if(!Number.isInteger(total)||total<1||total>500||!Number.isInteger(start)||start<1||!Number.isInteger(copies)||copies<1||copies>99){toast('Check package count, start number and copies.');return}const batchId='b'+Date.now()+'_'+nextId,name=$('batchName').value.trim()||`Batch ${new Set(labels.map(x=>x.batchId).filter(Boolean)).size+1}`,style=$('numberStyle').value;for(let i=0;i<total;i++){const n=start+i,number=style==='none'?'':style==='plain'?String(n):`${n}/${total}`;labels.push(makeLabel(`${name} · ${number||'Label '+(i+1)}`,number,copies,name,batchId))}persist();render();toast(`${total} labels generated.`)});
+$('addSingle').addEventListener('click',()=>{readDesign();const number=$('singleNumber').value.trim(),name=$('singleName').value.trim()||`Custom label ${nextId}`,copies=Math.max(1,Math.min(99,+$('singleCopies').value||1));const l=makeLabel(name,number,copies,'',null);labels.push(l);if(editingId!==null){labels=labels.filter(x=>x.id!==editingId||x===l);editingId=null}persist();render();toast('Label added and ready to print.')});
+$('labelList').addEventListener('change',e=>{if(e.target.matches('[data-select]')){const l=labels.find(x=>x.id===+e.target.dataset.select);if(l)l.selected=e.target.checked;persist();render()}});
+$('labelList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=+(b.dataset.edit||b.dataset.copy||b.dataset.delete);const l=labels.find(x=>x.id===id);if(!l)return;if(b.dataset.delete){labels=labels.filter(x=>x.id!==id);persist();render()}else if(b.dataset.copy){labels.push({...structuredClone(l),id:nextId++,name:l.name+' (copy)',selected:true});persist();render();toast('Label duplicated')}else if(b.dataset.edit){$('singleName').value=l.name;$('singleNumber').value=l.number;$('singleCopies').value=l.copies;fields=structuredClone(l.fields||defaults);renderFields();applyDesign(l.design||design);editingId=id;switchTab('single');$('addSingle').textContent='Update label';toast('Edit fields and settings, then click Update label.') }});
+$('selectAll').addEventListener('click',()=>{const all=labels.length&&labels.every(x=>x.selected);labels.forEach(x=>x.selected=!all);persist();render()});
+$('deleteSelected').addEventListener('click',()=>{const n=labels.filter(x=>x.selected).length;if(!n){toast('Select labels first');return}labels=labels.filter(x=>!x.selected);persist();render();toast(`${n} labels deleted`)});
+$('clearBtn').addEventListener('click',()=>{if(labels.length&&confirm('Delete all labels from this workspace?')){labels=[];persist();render();toast('Workspace cleared')}});
+$('saveTemplate').addEventListener('click',()=>{readDesign();const name=$('templateName').value.trim();if(!name){toast('Enter a template name');return}templates.push({name,...snapshot()});persist();renderTemplates();$('templateName').value='';toast('Template saved in this browser')});
+$('templateList').addEventListener('click',e=>{const load=e.target.closest('[data-load-template]'),del=e.target.closest('[data-delete-template]');if(load){const t=templates[+load.dataset.loadTemplate];fields=structuredClone(t.fields);renderFields();applyDesign(t.design);toast(`Loaded ${t.name}`)}if(del){templates.splice(+del.dataset.deleteTemplate,1);persist();renderTemplates();toast('Template deleted')}});
+$('orientation').addEventListener('change',()=>{if($('orientation').value==='landscape'){const w=$('labelWidth').value;$('labelWidth').value=$('labelHeight').value;$('labelHeight').value=w}updatePreview()});
+$('sizePreset').addEventListener('change',()=>{const v=$('sizePreset').value;if(v!=='custom'){const [w,h]=v.split('x').map(Number);$('labelWidth').value=w;$('labelHeight').value=h;updatePreview()}});
+['labelWidth','labelHeight','borderStyle','borderWidth','innerPad','fieldGap'].forEach(id=>$(id).addEventListener('input',updatePreview));
+function doPrint(){const chosen=labels.filter(x=>x.selected);if(!chosen.length){toast('Select at least one label to print');return}let html='';let first=chosen[0].design||design;const d=first.orientation==='landscape'?{w:Math.max(first.width,first.height),h:Math.min(first.width,first.height)}:{w:Math.min(first.width,first.height),h:Math.max(first.width,first.height)};document.documentElement.style.setProperty('--page-w',d.w+'mm');document.documentElement.style.setProperty('--page-h',d.h+'mm');chosen.forEach(l=>{const s=l.design||design,fs=l.fields||fields;for(let c=0;c<l.copies;c++){const content=fs.map(f=>{const val=String(f.text??'').replaceAll('{number}',l.number||'');return `<div class="print-field" style="font-family:${esc(f.font||'Arial')};font-size:${+f.size||14}pt;font-weight:${f.bold?'700':'400'};text-align:${esc(f.align||'left')}">${esc(val)}</div>`}).join('');html+=`<section class="print-sheet"><div class="print-label" style="border:${s.borderStyle==='none'?'none':`${s.borderWidth}mm ${s.borderStyle} #000`};padding:${s.innerPad}mm;gap:${s.fieldGap}mm">${content}</div></section>`}});$('printRoot').innerHTML=html;window.print()}
+$('printTop').addEventListener('click',doPrint);$('printBottom').addEventListener('click',doPrint);window.addEventListener('afterprint',()=>{$('printRoot').innerHTML=''});
+renderFields();render();renderTemplates();updatePreview();
+})();
+</script>
+</body></html>
